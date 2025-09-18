@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+
+# OS-specific files
+.DS_Store
+
+# Python files
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
